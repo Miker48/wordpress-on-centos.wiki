@@ -12,8 +12,8 @@ Welcome to the wordpress-on-centos wiki!
 
 *  1.5 Select boot from USB, and follow the instruction to load CentOS
 
-# 1. install wordpress on CentOS
+# 2. install wordpress on CentOS
 
-# 1. setup apache / SSL
+# 3. setup apache / SSL
 
 
