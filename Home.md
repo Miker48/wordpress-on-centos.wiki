@@ -1,6 +1,6 @@
 Welcome to the wordpress-on-centos wiki!
 
-1. Install CentOS
+# 1. Install CentOS
 
 *  1.1 Downlaod CentOS 8 iso image from http://isoredirect.centos.org/centos/8/isos/x86_64/
 
@@ -12,8 +12,8 @@ Welcome to the wordpress-on-centos wiki!
 
 *  1.5 Select boot from USB, and follow the instruction to load CentOS
 
-1. install wordpress on CentOS
+# 1. install wordpress on CentOS
 
-1. setup apache / SSL
+# 1. setup apache / SSL
 
 
