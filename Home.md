@@ -14,6 +14,12 @@ Welcome to the wordpress-on-centos wiki!
 1. Install mariadb, apache, php
 >  dnf install mariadb-server httpd php-json php-mysqlnd php-fpm 
 
+2. Enable / Start mariadb and apahce web server
+>  systemctl enable --now mariadb httpd
+
+3. Open firewall for https traffic
+> firewall-cmd --permanent --zone=public --add-service=https
+> firewall-cmd --reload
 
 # 3. setup apache / SSL
 
