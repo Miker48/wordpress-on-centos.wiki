@@ -26,12 +26,12 @@ Welcome to the wordpress-on-centos wiki!
 
 5. Create the database "wordpress" and give the user "admin" access to the new created "wordpress" database with password xxx
 
-> mysql -u root -p
-> mysql> CREATE DATABASE wordpress;
-> mysql> CREATE USER `admin`@`localhost` IDENTIFIED BY 'xxx';
-> mysql> GRANT ALL ON wordpress.* TO `admin`@`localhost`;
-> mysql> FLUSH PRIVILEGES;
-> mysql> exit
+> mysql -u root -p     <<BR>>
+> mysql> CREATE DATABASE wordpress; <<BR>>
+> mysql> CREATE USER `admin`@`localhost` IDENTIFIED BY 'xxx';  <<BR>>
+> mysql> GRANT ALL ON wordpress.* TO `admin`@`localhost`;  <<BR>>
+> mysql> FLUSH PRIVILEGES;  <<BR>>
+> mysql> exit <<BR>>
 
 
 
