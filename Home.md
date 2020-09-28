@@ -45,3 +45,9 @@ Welcome to the wordpress-on-centos wiki!
 > chcon -t httpd_sys_rw_content_t /var/www/html/wordpress -R
 
 1. Perform the actual WordPress installation / setup by accesing http://localhost/wordpress and follow the instructions. 
+
+1. install plugins
+ > 1. In order to use the wordpress app, we need to install php-xml, and restart httpd.
+  > dnf install php-xml-y
+  > systemctl restart httpd
+## 4. Download / install wordpress app on iPhone
