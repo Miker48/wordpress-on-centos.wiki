@@ -9,7 +9,7 @@ Welcome to the wordpress-on-centos wiki!
 1. Select boot from USB, and follow the instruction to load CentOS
  > NOTE: we need setup software mirror (RAID1) on 2 x 2 TB disks
 
-## 2. Install wordpress on CentOS
+## 2. Install MariaDB, Apache, PHP on CentOS
 
 1. Install mariadb, apache, php rpms
 >  dnf install mariadb-server httpd php-json php-mysqlnd php-fpm 
@@ -33,5 +33,17 @@ Welcome to the wordpress-on-centos wiki!
 > mysql> FLUSH PRIVILEGES;  <BR>
 > mysql> exit <BR>
 
+## 3. Install  WordPress
+1. Download WordPress from wordpress.org
+> wget https://wordpress.org/latest.tar.gz -O /tmp/wordpress.tar.gz
+$ tar xf wordpress.tar.gz
 
+Copy the extracted WordPress directory into the /var/www/html directory:
+
+# cp -r wordpress /var/www/html
+
+Lastly in this step, change permissions and change file SELinux security context:
+
+# chown -R apache:apache /var/www/html/wordpress
+# chcon -t httpd_sys_rw_content_t /var/www/html/wordpress -R
 
