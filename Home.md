@@ -76,7 +76,8 @@ This wiki includes the steps to setup wordpress on centos 8 for my family blog: 
  > \#  DocumentRoot "/var/www/html" <BR>
  > \#  ServerName yehfamily.us <BR>
  > \#</VirtualHost> <BR>
- and restart http service
+
+and restart http service
  > systemctl restart httpd
 5. get certificate
  > sudo certbot certonly --apache
