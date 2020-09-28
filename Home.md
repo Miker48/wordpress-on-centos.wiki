@@ -37,17 +37,17 @@ Welcome to the wordpress-on-centos wiki!
 1. Download WordPress from wordpress.org
 > wget https://wordpress.org/latest.tar.gz -O /tmp/wordpress.tar.gz
 
-1. Extarct files in wordpress.tar.gz the to /var/www/html
+2. Extarct files in wordpress.tar.gz the to /var/www/html
 > tar xvf /tmp/wordpress.tar.gz -C /var/www/html
 
-1. Change ownership to user / group of "apache", and change file SELinux security context:
+3. Change ownership to user / group of "apache", and change file SELinux security context:
 > chown -R apache:apache /var/www/html/wordpress
 > chcon -t httpd_sys_rw_content_t /var/www/html/wordpress -R
 
-1. Perform the actual WordPress installation / setup by accesing http://localhost/wordpress and follow the instructions. 
+4. Perform the actual WordPress installation / setup by accesing http://localhost/wordpress and follow the instructions. 
 
-1. install plugins
+5. install plugins
  > 1. In order to use the wordpress app, we need to install php-xml, and restart httpd.
-  > dnf install php-xml-y
+  > dnf install php-xml-y <BR>
   > systemctl restart httpd
 ## 4. Download / install wordpress app on iPhone
