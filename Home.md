@@ -44,4 +44,4 @@ Welcome to the wordpress-on-centos wiki!
 > chown -R apache:apache /var/www/html/wordpress
 > chcon -t httpd_sys_rw_content_t /var/www/html/wordpress -R
 
-## 4. Perform the actual WordPress installation / setup by accesing http://localhost/wordpress and follow the instructions. 
+1. Perform the actual WordPress installation / setup by accesing http://localhost/wordpress and follow the instructions. 
