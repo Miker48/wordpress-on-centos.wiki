@@ -59,18 +59,18 @@ This wiki includes the steps to setup wordpress on centos 8 for my family blog: 
   > dnf install php-xml-y <BR>
   > systemctl restart httpd
 
-## 5. How to setup SSL and renew SSL cert
-1. google search "lets encrypt"
-2. install EPEL repo
+## 5. Setup free SSL cert by using  "let's encrypt"
+I'm using letsencrypt for free SSL cert.
+1. install EPEL repo
  >  yum install https://dl.fedoraproject.org/pub/epel/epel-     release-latest-8.noarch.rpm
 
-3. install python3-mock
- >   dnf --enablerepo=PowerTools install python3-mock
+2. install python3-mock
+ >  dnf --enablerepo=PowerTools install python3-mock
 
-4. install cerbot
+3. install cerbot
  >  sudo dnf install certbot python3-certbot-apache
 
-5. Update /etc/httpd/conf/http.conf file and add virtual host like this in order to make certbot working
+4. Update /etc/httpd/conf/http.conf file and add virtual host like this in order to make certbot working
 
  > \#<VirtualHost 192.168.1.10>  <BR>
  > \#  DocumentRoot "/var/www/html" <BR>
@@ -79,10 +79,10 @@ This wiki includes the steps to setup wordpress on centos 8 for my family blog: 
 
 and restart http service
  > systemctl restart httpd
-6. get certificate
+5. get certificate
  > sudo certbot certonly --apache
 
-7. update /etc/httpd/conf.d/ssl.conf, and add key / cert
+6. update /etc/httpd/conf.d/ssl.conf, and add key / cert
 
  > SSLCertificateFile /etc/letsencrypt/live/yehfamily.us/fullchain.pem <BR>
  > SSLCertificateKeyFile  /etc/letsencrypt/live/yehfamily.us/privkey.pem
@@ -90,5 +90,5 @@ and restart http service
 
  and roll back the httpd.conf changes (remove the virtual host part)
 
-8. restart httpd
+7. restart httpd
 > systemctl restart httpd
