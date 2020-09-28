@@ -57,3 +57,17 @@ This wiki includes the steps to setup wordpress on centos 8 for my family blog: 
 1. In order to use the wordpress app, we need to install php-xml, and restart httpd.
   > dnf install php-xml-y <BR>
   > systemctl restart httpd
+
+## 5. How to setup SSL and renew SSL cert
+1. google search "lets encrypt"
+2. install EPEL repo
+>  yum install https://dl.fedoraproject.org/pub/epel/epel-     release-latest-8.noarch.rpm
+
+3. install python3-mock
+>   dnf --enablerepo=PowerTools install python3-mock
+
+4. install cerbot
+>  sudo dnf install certbot python3-certbot-apache
+
+5. get certificate
+> sudo certbot certonly --apache
