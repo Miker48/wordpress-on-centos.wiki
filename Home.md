@@ -11,7 +11,7 @@ Welcome to the wordpress-on-centos wiki!
 
 ## 2. Install wordpress on CentOS
 
-1. Install mariadb, apache, php
+1. Install mariadb, apache, php rpms
 >  dnf install mariadb-server httpd php-json php-mysqlnd php-fpm 
 
 2. Enable / Start mariadb and apahce web server
