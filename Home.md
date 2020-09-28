@@ -1,6 +1,6 @@
 Welcome to the wordpress-on-centos wiki!
 
-# 1. Install CentOS
+## 1. Install CentOS
 
 1. Download CentOS 8 iso image from http://isoredirect.centos.org/centos/8/isos/x86_64/
 1. Copy ths iso to USB drive
@@ -9,7 +9,7 @@ Welcome to the wordpress-on-centos wiki!
 1. Select boot from USB, and follow the instruction to load CentOS
  > NOTE: we need setup software mirror (RAID1) on 2 x 2 TB disks
 
-# 2. install wordpress on CentOS
+## 2. Install wordpress on CentOS
 
 1. Install mariadb, apache, php
 >  dnf install mariadb-server httpd php-json php-mysqlnd php-fpm 
@@ -32,6 +32,6 @@ Welcome to the wordpress-on-centos wiki!
 > mysql> GRANT ALL ON wordpress.* TO `admin`@`localhost`;
 > mysql> FLUSH PRIVILEGES;
 > mysql> exit
-# 3. setup apache / SSL
+
 
 
