@@ -21,6 +21,17 @@ Welcome to the wordpress-on-centos wiki!
 > firewall-cmd --permanent --zone=public --add-service=https
 > firewall-cmd --reload
 
+4. Secure mariadb and set the root password
+>  mysql_secure_installation
+
+5. Create the database "wordpress" and give the user "admin" access to the new created "wordpress" database with password xxx
+
+> mysql -u root -p
+> mysql> CREATE DATABASE wordpress;
+> mysql> CREATE USER `admin`@`localhost` IDENTIFIED BY 'xxx';
+> mysql> GRANT ALL ON wordpress.* TO `admin`@`localhost`;
+> mysql> FLUSH PRIVILEGES;
+> mysql> exit
 # 3. setup apache / SSL
 
 
