@@ -69,5 +69,21 @@ This wiki includes the steps to setup wordpress on centos 8 for my family blog: 
 4. install cerbot
 >  sudo dnf install certbot python3-certbot-apache
 
+4. Update /etc/httpd/conf/http.conf file and add virtual host like this in order to make certbot working
+
+ > #<VirtualHost 192.168.1.223>  <BR>
+ > #  DocumentRoot "/var/www/html" <BR>
+ > #  ServerName yehfamily.us <BR>
+ > #</VirtualHost> <BR>
 5. get certificate
 > sudo certbot certonly --apache
+
+6. update /etc/httpd/conf.d/ssl.conf, and add key / cert
+
+> SSLCertificateFile /etc/letsencrypt/live/yehfamily.us/fullchain.pem <BR>
+> SSLCertificateKeyFile  /etc/letsencrypt/live/yehfamily.us/privkey.pem
+
+
+and roll back the httpd.conf changes (remove the virtual host part)
+
+7. restart httpd
