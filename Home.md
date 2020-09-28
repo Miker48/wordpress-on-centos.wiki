@@ -36,14 +36,11 @@ Welcome to the wordpress-on-centos wiki!
 ## 3. Install  WordPress
 1. Download WordPress from wordpress.org
 > wget https://wordpress.org/latest.tar.gz -O /tmp/wordpress.tar.gz
-$ tar xf wordpress.tar.gz
 
-Copy the extracted WordPress directory into the /var/www/html directory:
+1. Extarct files in wordpress.tar.gz the to /var/www/html
+> tar xvf /tmp/wordpress.tar.gz -C /var/www/html
 
-# cp -r wordpress /var/www/html
-
-Lastly in this step, change permissions and change file SELinux security context:
-
-# chown -R apache:apache /var/www/html/wordpress
-# chcon -t httpd_sys_rw_content_t /var/www/html/wordpress -R
+1. Change ownership to user / group of "apache", and change file SELinux security context:
+> chown -R apache:apache /var/www/html/wordpress
+> chcon -t httpd_sys_rw_content_t /var/www/html/wordpress -R
 
